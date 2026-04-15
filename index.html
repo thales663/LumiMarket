@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LumiMarket — Produtos digitais de alta qualidade para quem busca crescimento real." />
+  <title>LumiMarket — Produtos Digitais Premium</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <a href="#" class="logo" aria-label="LumiMarket Home">
+    <div class="logo-icon" aria-hidden="true">✨</div>
+    Lumi<span>Market</span>
+  </a>
+
+  <nav class="site-nav" id="nav-menu" role="navigation" aria-label="Menu principal">
+    <a href="#products">Produtos</a>
+    <a href="#features">Benefícios</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contato</a>
+    <a href="#products" class="btn-nav">Ver Produtos</a>
+  </nav>
+
+  <button id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+  </button>
+</header>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section class="hero" id="home" aria-label="Início">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Produtos Digitais de Alta Performance
+    </div>
+
+    <h1 class="hero-title">
+      Transforme seu negócio com<br/>
+      produtos <em>que entregam</em> resultados
+    </h1>
+
+    <p class="hero-subtitle">
+      Acesse ferramentas, cursos e soluções digitais desenvolvidas para quem busca crescimento real, consistente e escalável.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+        Explorar Produtos
+      </a>
+      <a href="#features" class="btn-ghost">
+        Como funciona
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number" data-count="1200" id="stat-products">0</div>
+        <div class="stat-label">Clientes Satisfeitos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="98" id="stat-offers">0</div>
+        <div class="stat-label">% de Satisfação</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="24">0</div>
+        <div class="stat-label">Suporte 24h</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCTS
+══════════════════════════════════════════ -->
+<section id="products" aria-label="Nossos Produtos">
+  <div class="section-header centered">
+    <div class="section-label">Catálogo</div>
+    <h2 class="section-title">Nossos Produtos</h2>
+    <p class="section-subtitle">Soluções digitais criadas para resultados reais. Escolha o que faz sentido pra você.</p>
+  </div>
+
+  <div id="products-grid" role="list" aria-live="polite" aria-label="Lista de produtos">
+    <!-- Produtos carregados dinamicamente via Firestore -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FEATURES / BENEFITS
+══════════════════════════════════════════ -->
+<section id="features" aria-label="Benefícios">
+  <div class="section-header centered">
+    <div class="section-label">Por que escolher</div>
+    <h2 class="section-title">Tudo que você precisa</h2>
+    <p class="section-subtitle">Uma plataforma completa para sua jornada de crescimento digital.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">⚡</div>
+      <h3 class="feature-title">Acesso Imediato</h3>
+      <p class="feature-text">Assim que a compra é aprovada, você recebe acesso instantâneo ao produto. Sem filas, sem espera.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">🔒</div>
+      <h3 class="feature-title">Pagamento Seguro</h3>
+      <p class="feature-text">Checkout protegido pela Kiwify com criptografia SSL. Seus dados financeiros estão 100% seguros.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">🎯</div>
+      <h3 class="feature-title">Conteúdo de Qualidade</h3>
+      <p class="feature-text">Cada produto é curado e testado antes de ser listado. Garantimos que você receberá valor real.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">💬</div>
+      <h3 class="feature-title">Suporte Dedicado</h3>
+      <p class="feature-text">Nossa equipe está disponível para tirar dúvidas e garantir que você aproveite ao máximo cada produto.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">🔄</div>
+      <h3 class="feature-title">Atualizações Incluídas</h3>
+      <p class="feature-text">Você recebe todas as futuras atualizações dos produtos adquiridos, sem pagar nada a mais.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">🏆</div>
+      <h3 class="feature-title">Garantia de Satisfação</h3>
+      <p class="feature-text">Não ficou satisfeito? Solicitamos o reembolso dentro do prazo legal de 7 dias, sem questionamentos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════ -->
+<section id="faq" aria-label="Perguntas Frequentes">
+  <div class="section-header centered">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">Perguntas frequentes</h2>
+    <p class="section-subtitle">Tudo o que você precisa saber antes de comprar.</p>
+  </div>
+
+  <div class="faq-list" role="list">
+
+    <div class="faq-item" role="listitem">
+      <button class="faq-question" aria-expanded="false">
+        Como recebo meu produto após a compra?
+        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p>Após a aprovação do pagamento, você recebe automaticamente um e-mail com o link de acesso ao produto adquirido. O processo é 100% automático e leva apenas alguns minutos.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" role="listitem">
+      <button class="faq-question" aria-expanded="false">
+        Quais formas de pagamento são aceitas?
+        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p>Aceitamos cartões de crédito (Visa, Mastercard, Elo, Amex), boleto bancário e PIX. O checkout é gerenciado pela Kiwify, plataforma líder em vendas digitais no Brasil.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" role="listitem">
+      <button class="faq-question" aria-expanded="false">
+        Há garantia de devolução do dinheiro?
+        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p>Sim! De acordo com o Código de Defesa do Consumidor, você tem 7 dias após a compra para solicitar o reembolso integral, sem necessidade de justificativa. Basta entrar em contato conosco.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" role="listitem">
+      <button class="faq-question" aria-expanded="false">
+        As promoções são por tempo limitado?
+        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p>Sim, todas as promoções exibidas têm data de início e fim definidas. Quando a promoção encerra, o preço retorna ao valor original automaticamente. Aproveite enquanto está disponível!</p>
+      </div>
+    </div>
+
+    <div class="faq-item" role="listitem">
+      <button class="faq-question" aria-expanded="false">
+        Posso usar em dispositivos móveis?
+        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer">
+        <p>Todos os nossos produtos digitais são compatíveis com celular, tablet e computador. Você pode acessar de qualquer dispositivo conectado à internet.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+<section id="contact" aria-label="Contato">
+  <div class="contact-wrap">
+    <div class="section-header">
+      <div class="section-label">Contato</div>
+      <h2 class="section-title">Fale conosco</h2>
+      <p class="section-subtitle">Tem dúvidas? Nossa equipe responde em até 24h úteis.</p>
+    </div>
+
+    <form id="contact-form" novalidate>
+      <div class="form-group">
+        <label for="contact-name">Nome completo</label>
+        <input type="text" id="contact-name" class="form-control" placeholder="Seu nome" autocomplete="name" required />
+      </div>
+      <div class="form-group">
+        <label for="contact-email">E-mail</label>
+        <input type="email" id="contact-email" class="form-control" placeholder="seu@email.com" autocomplete="email" required />
+      </div>
+      <div class="form-group">
+        <label for="contact-msg">Mensagem</label>
+        <textarea id="contact-msg" class="form-control" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">
+        Enviar Mensagem
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo" aria-label="LumiMarket">
+        <div class="logo-icon" aria-hidden="true">✨</div>
+        Lumi<span>Market</span>
+      </a>
+      <p>Plataforma de produtos digitais premium para quem quer crescer de verdade no mundo digital.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#products">Produtos</a></li>
+        <li><a href="#features">Benefícios</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Termos de Uso</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+        <li><a href="#">Reembolso</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Suporte</h4>
+      <ul>
+        <li><a href="#contact">Contato</a></li>
+        <li><a href="#">Central de Ajuda</a></li>
+        <li><a href="#">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 LumiMarket. Todos os direitos reservados.</span>
+    <span>Feito com ✨ para você</span>
+  </div>
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
